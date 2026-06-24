@@ -1,1 +1,1 @@
-[{"uid":"39db84af0ac292a","name":"searchForProductWithoutLogin","time":{"start":1779999760843,"stop":1779999844260,"duration":83417},"status":"broken","severity":"critical"}]
+[{"uid":"6a741574289bc9fa","name":"verifyProductDetailsOnCart","time":{"start":1782182689422,"stop":1782182696915,"duration":7493},"status":"passed","severity":"normal"}]

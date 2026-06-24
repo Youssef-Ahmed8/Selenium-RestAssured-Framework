@@ -1,0 +1,1 @@
+{"uuid":"2cdacdcf-0ac0-44cd-abf7-59c9061084f5","name":"com.automationexercises.tests.ui.CartTest","children":["ea0ee825-04f8-4fb3-be39-cb266818ba12"],"befores":[{"name":"preCondition","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1782182683396,"stop":1782182683445}],"afters":[],"start":1782182683263,"stop":1782182697936}

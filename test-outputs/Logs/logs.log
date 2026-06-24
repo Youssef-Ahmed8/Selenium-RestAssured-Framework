@@ -3996,3 +3996,71 @@ Session ID: ff4b85093ca2a8333f970ef3317e59f9
 [INFO] - [28-05-2026 23:24:04] [main] [com.automationexercises.listeners.TestNGListeners] - Test Case searchForProductWithoutLogin failed.
 [INFO] - [28-05-2026 23:24:16] [main] [com.automationexercises.FileUtils] - Target File Path: "C:\Users\ahmed\IdeaProjects\Project Automation\test-output\reports\index.html", file was renamed to "AllureReport-28-05-2026_23-24-16.html".
 [INFO] - [28-05-2026 23:24:16] [main] [com.automationexercises.listeners.TestNGListeners] - TestNG execution finished.
+[INFO] - [23-06-2026 05:42:29] [main] [com.automationexercises.listeners.TestNGListeners] - TestNG execution started.
+[ERROR] - [23-06-2026 05:42:29] [main] [com.automationexercises.FileUtils] - Error occurred while force deleting file: C:\Users\ahmed\IdeaProjects\Project Automationtest-output\logs\logs.log C:\Users\ahmed\IdeaProjects\Project Automationtest-output\logs\logs.log
+[INFO] - [23-06-2026 05:42:29] [main] [com.automationexercises.listeners.TestNGListeners] - directories cleaned.
+[INFO] - [23-06-2026 05:42:29] [main] [com.automationexercises.FileUtils] - Directory created at: test-output/screenshots/
+[INFO] - [23-06-2026 05:42:29] [main] [com.automationexercises.FileUtils] - Directory created at: test-output/recordings/
+[INFO] - [23-06-2026 05:42:29] [main] [com.automationexercises.FileUtils] - Directory created at: src/test/resources/downloads/
+[INFO] - [23-06-2026 05:42:29] [main] [com.automationexercises.listeners.TestNGListeners] - directories created.
+[INFO] - [23-06-2026 05:42:29] [main] [com.automationexercises.listeners.TestNGListeners] - Properties loaded.
+[INFO] - [23-06-2026 05:42:30] [main] [com.automationexercises.report.AllureEnvironmentManger] - Allure environment variables set.
+[INFO] - [23-06-2026 05:42:42] [main] [com.automationexercises.report.AllureBinaryManager] - Allure binaries downloaded and extracted.
+[INFO] - [23-06-2026 05:42:42] [main] [com.automationexercises.listeners.TestNGListeners] - Allure environment variables set.
+[INFO] - [23-06-2026 05:42:43] [main] [com.automationexercises.drivers.GUIDriver] - Initializing WebDriver for browser: Edge
+[INFO] - [23-06-2026 05:42:43] [main] [com.automationexercises.drivers.GUIDriver] - Initializing WebDriver for browser:  EDGE
+[INFO] - [23-06-2026 05:42:49] [main] [com.automationexercises.utils.actions.BrowserActions] - Navigating to URL:  https://automationexercise.com/
+[INFO] - [23-06-2026 05:42:50] [main] [com.automationexercises.listeners.TestNGListeners] - Test Case invalidLoginUsingInvalidEmailTc started.
+[INFO] - [23-06-2026 05:43:02] [main] [com.automationexercises.apis.UserManagementAPI] - <html>
+  <body>{"responseCode": 201, "message": "User created!"}</body>
+</html>
+[INFO] - [23-06-2026 05:43:06] [main] [com.automationexercises.utils.actions.BrowserActions] - Navigating to URL:  https://automationexercise.com//login
+[INFO] - [23-06-2026 05:43:16] [main] [com.automationexercises.listeners.TestNGListeners] - Test Case invalidLoginUsingInvalidEmailTc failed.
+[INFO] - [23-06-2026 05:43:18] [main] [com.automationexercises.drivers.GUIDriver] - Initializing WebDriver for browser: Edge
+[INFO] - [23-06-2026 05:43:18] [main] [com.automationexercises.drivers.GUIDriver] - Initializing WebDriver for browser:  EDGE
+[INFO] - [23-06-2026 05:43:23] [main] [com.automationexercises.utils.actions.BrowserActions] - Navigating to URL:  https://automationexercise.com/
+[INFO] - [23-06-2026 05:43:23] [main] [com.automationexercises.listeners.TestNGListeners] - Test Case invalidLoginUsingInvalidPasswordTc started.
+[INFO] - [23-06-2026 05:43:25] [main] [com.automationexercises.apis.UserManagementAPI] - <html>
+  <body>{"responseCode": 400, "message": "Email already exists!"}</body>
+</html>
+[INFO] - [23-06-2026 05:43:25] [main] [com.automationexercises.listeners.TestNGListeners] - Test Case invalidLoginUsingInvalidPasswordTc failed.
+[INFO] - [23-06-2026 05:43:25] [main] [com.automationexercises.drivers.GUIDriver] - Initializing WebDriver for browser: Edge
+[INFO] - [23-06-2026 05:43:25] [main] [com.automationexercises.drivers.GUIDriver] - Initializing WebDriver for browser:  EDGE
+[INFO] - [23-06-2026 05:43:31] [main] [com.automationexercises.utils.actions.BrowserActions] - Navigating to URL:  https://automationexercise.com/
+[INFO] - [23-06-2026 05:43:31] [main] [com.automationexercises.listeners.TestNGListeners] - Test Case validLoginTc started.
+[INFO] - [23-06-2026 05:43:32] [main] [com.automationexercises.apis.UserManagementAPI] - <html>
+  <body>{"responseCode": 400, "message": "Email already exists!"}</body>
+</html>
+[INFO] - [23-06-2026 05:43:32] [main] [com.automationexercises.listeners.TestNGListeners] - Test Case validLoginTc failed.
+[INFO] - [23-06-2026 05:43:48] [main] [com.automationexercises.FileUtils] - Target File Path: "C:\Users\ahmed\IdeaProjects\Project Automation\test-output\reports\index.html", file was renamed to "AllureReport-23-06-2026_05-43-48.html".
+[INFO] - [23-06-2026 05:43:50] [main] [com.automationexercises.listeners.TestNGListeners] - TestNG execution finished.
+[INFO] - [23-06-2026 05:44:40] [main] [com.automationexercises.listeners.TestNGListeners] - TestNG execution started.
+[ERROR] - [23-06-2026 05:44:40] [main] [com.automationexercises.FileUtils] - Error occurred while force deleting file: C:\Users\ahmed\IdeaProjects\Project Automationtest-output\logs\logs.log C:\Users\ahmed\IdeaProjects\Project Automationtest-output\logs\logs.log
+[INFO] - [23-06-2026 05:44:40] [main] [com.automationexercises.listeners.TestNGListeners] - directories cleaned.
+[INFO] - [23-06-2026 05:44:40] [main] [com.automationexercises.FileUtils] - Directory created at: test-output/screenshots/
+[INFO] - [23-06-2026 05:44:40] [main] [com.automationexercises.FileUtils] - Directory created at: test-output/recordings/
+[INFO] - [23-06-2026 05:44:40] [main] [com.automationexercises.FileUtils] - Directory created at: src/test/resources/downloads/
+[INFO] - [23-06-2026 05:44:40] [main] [com.automationexercises.listeners.TestNGListeners] - directories created.
+[INFO] - [23-06-2026 05:44:40] [main] [com.automationexercises.listeners.TestNGListeners] - Properties loaded.
+[INFO] - [23-06-2026 05:44:40] [main] [com.automationexercises.report.AllureEnvironmentManger] - Allure environment variables set.
+[INFO] - [23-06-2026 05:44:42] [main] [com.automationexercises.report.AllureBinaryManager] - Allure binaries already exist.
+[INFO] - [23-06-2026 05:44:42] [main] [com.automationexercises.listeners.TestNGListeners] - Allure environment variables set.
+[INFO] - [23-06-2026 05:44:43] [main] [com.automationexercises.drivers.GUIDriver] - Initializing WebDriver for browser: Edge
+[INFO] - [23-06-2026 05:44:43] [main] [com.automationexercises.drivers.GUIDriver] - Initializing WebDriver for browser:  EDGE
+[INFO] - [23-06-2026 05:44:48] [main] [com.automationexercises.utils.actions.BrowserActions] - Navigating to URL:  https://automationexercise.com/
+[INFO] - [23-06-2026 05:44:49] [main] [com.automationexercises.listeners.TestNGListeners] - Test Case verifyProductDetailsOnCart started.
+[INFO] - [23-06-2026 05:44:50] [main] [com.automationexercises.utils.actions.BrowserActions] - Navigating to URL:  https://automationexercise.com//products
+[INFO] - [23-06-2026 05:44:51] [main] [com.automationexercises.utils.actions.ElementActions] - initialLocation: (786, 854)
+[INFO] - [23-06-2026 05:44:52] [main] [com.automationexercises.utils.actions.ElementActions] - finalLocation: (786, 854)
+[INFO] - [23-06-2026 05:44:52] [main] [com.automationexercises.utils.actions.ElementActions] - Clicked on element: By.xpath: //div[@class='features_items']//div[@class='productinfo text-center']/p[.='Men Tshirt']
+[INFO] - [23-06-2026 05:44:53] [main] [com.automationexercises.utils.actions.ElementActions] - Clicked on element:  By.xpath: //div[@class='features_items']//div[@class='overlay-content']/p[.='Men Tshirt']//following-sibling::a
+[INFO] - [23-06-2026 05:44:54] [main] [com.automationexercises.utils.actions.ElementActions] - Text retrieved from element:  By.cssSelector: .modal-body>p  is:  Your product has been added to cart.
+[INFO] - [23-06-2026 05:44:54] [main] [com.automationexercises.pages.ProductsPage] - Validating item added label:  Your product has been added to cart.
+[INFO] - [23-06-2026 05:44:55] [main] [com.automationexercises.utils.actions.ElementActions] - Clicked on element:  By.cssSelector: p>a[href='/view_cart']
+[INFO] - [23-06-2026 05:44:55] [main] [com.automationexercises.utils.actions.ElementActions] - Text retrieved from element:  By.xpath: (//h4 /a[.='Men Tshirt'])[1]  is:  Men Tshirt
+[INFO] - [23-06-2026 05:44:55] [main] [com.automationexercises.utils.actions.ElementActions] - Text retrieved from element:  By.xpath: (//h4 /a[.='Men Tshirt']//following::td[@class='cart_price']/p)[1]  is:  Rs. 400
+[INFO] - [23-06-2026 05:44:55] [main] [com.automationexercises.utils.actions.ElementActions] - Text retrieved from element:  By.xpath: (//h4 /a[.='Men Tshirt']//following::td[@class='cart_quantity']/button)[1]  is:  1
+[INFO] - [23-06-2026 05:44:56] [main] [com.automationexercises.utils.actions.ElementActions] - Text retrieved from element:  By.xpath: (//h4 /a[.='Men Tshirt']//following::td[@class='cart_total']/p)[1]  is:  Rs. 400
+[INFO] - [23-06-2026 05:44:56] [main] [com.automationexercises.listeners.TestNGListeners] - Test Case verifyProductDetailsOnCart passed.
+[INFO] - [23-06-2026 05:45:07] [main] [com.automationexercises.FileUtils] - Target File Path: "C:\Users\ahmed\IdeaProjects\Project Automation\test-output\reports\index.html", file was renamed to "AllureReport-23-06-2026_05-45-07.html".
+[INFO] - [23-06-2026 05:45:08] [main] [com.automationexercises.listeners.TestNGListeners] - TestNG execution finished.
